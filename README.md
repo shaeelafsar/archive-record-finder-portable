@@ -1,35 +1,31 @@
 # Archive Record Finder
 
-A local Azure AI Search demo with 100 fictional XML records and one linked text PDF. Try keyword search, hybrid keyword/vector search with semantic reranking, and exact filters for vendor, document type, invoice/order number, and date. Eight editable presets let you compare results and download the original XML and PDF.
+A local Azure AI Search demo with 100 fictional XML records, one linked PDF, keyword and hybrid search, filters, and XML/PDF downloads.
 
-**Status:** Azure resource provisioning was tested, but the full live demo is not verified. A Storage network policy blocked setup before indexing in the test environments. Local tests mock Azure; they do not establish that your subscription can run the demo.
+**Status:** Resource deployment was tested; live search and downloads are not yet verified. Network policy blocked setup in the test environments.
 
-## Safety and support boundary
-
-**Synthetic demo only. Never upload real records, credentials, or secrets.**
-
-**The local application and setup commands use the signed-in operator identity. Search uses its managed identity for service-to-service indexing and vectorization requests to Blob Storage and the embedding model. There is no per-user or document-level authorization. Keep the application on `http://127.0.0.1:8765`. Do not expose it through a proxy, tunnel, container port publication, or public host. Its request token is not a user-authentication system.**
-
-**The template requests public HTTPS endpoints reachable from the internet, without IP allowlists. Requests still require Microsoft Entra authentication and the right permissions. Blob containers are private, and shared keys and anonymous Blob access are disabled. This is not Private Link. Deploy only where your organization permits this setup; do not bypass network or security controls.**
-
-**Setup writes fixed demo blob names. Search definitions use fixed names and refuse existing objects unless `--replace-existing` is explicit. That option can overwrite dedicated demo definitions and data. Use dedicated resources, never a shared production index/container. Upload/setup do not reconcile deletions: removed XML records or blobs can leave stale indexed records.**
-
-**Azure resources, embedding calls, semantic ranking, logging, and scheduled indexer runs can incur charges. Availability, quotas, model deployments, semantic plan limits, policy, and RBAC propagation can prevent operation. The demo relevance floor is not a confidence score and may hide relevant results.**
-
-Default support is **Azure public cloud**: Search `search.windows.net`, Blob `blob.core.windows.net`, and supported Foundry/OpenAI public-cloud endpoints. Sovereign clouds, arbitrary endpoint overrides, private-only networks, production access control, arbitrary XML schemas, scanned-PDF OCR, and deletion reconciliation are not implemented.
+[First-time setup](#setup-installation-and-usage) | [Optional runbook](#runbook-optional) | [Security](#security-considerations)
 
 ## Prerequisites
 
-- Git (or download the repository ZIP), [Python **3.11 or 3.12**](https://www.python.org/downloads/), [Azure CLI](https://learn.microsoft.com/cli/azure/install-azure-cli), and a modern browser. The commands below use **PowerShell 7 on Windows**. Other operating systems require equivalent paths and shell syntax and have not been independently tested.
-- For a new deployment, [Bicep support for Azure CLI](https://learn.microsoft.com/azure/azure-resource-manager/bicep/install) and permission to create a resource group, deploy resources, and assign Azure roles in an approved subscription. Azure Developer CLI is not required.
-- An approved Azure region with Search Basic, semantic ranking, and [availability and quota for `text-embedding-3-small`](https://learn.microsoft.com/azure/ai-services/openai/concepts/models). The template defaults to the regional `Standard` deployment SKU.
-- Approved public HTTPS connectivity from your machine to Azure sign-in, management, Search, Blob, and model endpoints, and from Search to Blob and the model. Network policy can block this even if your Azure roles are correct.
+- **Tools:** Git, [Python 3.11 or 3.12](https://www.python.org/downloads/), [Azure CLI](https://learn.microsoft.com/cli/azure/install-azure-cli) with [Bicep](https://learn.microsoft.com/azure/azure-resource-manager/bicep/install), and a browser.
+- **Terminal:** PowerShell 7 on Windows. Other operating systems need equivalent commands and have not been independently tested.
+- **Azure permissions:** Create a resource group, deploy resources, and assign roles in an approved subscription.
+- **Azure availability:** Search Basic, semantic ranking, and [quota for `text-embedding-3-small`](https://learn.microsoft.com/azure/ai-services/openai/concepts/models) with regional `Standard` deployment.
+- **Network:** Approved public HTTPS access from your machine to Azure, and from Search to Blob Storage and the model. No VPN is assumed.
 
-## Quickstart
+## Security considerations
 
-Run these commands in **PowerShell 7 on Windows**, from the repository folder. Replace each value in `<angle-brackets>` with your own value; keep the surrounding quotes. Use the same subscription, region, demo label, and user object ID in the preview and deployment. **Stop if a command fails** and check [Troubleshooting](#troubleshooting).
+- **Synthetic data only.** Never upload real records, credentials, or secrets.
+- **Local use only.** Keep the app on `http://127.0.0.1:8765`; do not publish or tunnel it. There is no user login or document-level authorization; its request token is not a login system.
+- **Public Azure endpoints.** No IP allowlists or Private Link. Entra authentication is required; Blob containers are private, with anonymous access and shared keys disabled. Do not bypass your organization's policies.
+- **Private local config.** `config.local.json` is gitignored. Never commit it, access tokens, logs, or evaluation reports.
+- **Dedicated resources only.** Uploads overwrite matching demo files; replacement can overwrite Search definitions. Removing local records does not remove previously indexed data.
+- **Charges continue when the app stops.** Search, model usage, Storage, semantic requests, logging, and scheduled indexing may incur costs. Review pricing and delete the dedicated group when finished.
 
-If you already have compatible, dedicated resources, complete steps 1–3, then follow [Use existing dedicated resources](#use-existing-dedicated-resources).
+## Setup, installation, and usage
+
+Follow these steps once. Replace `<placeholders>` with your values, keeping the quotes. **Stop if a command fails.** Already have resources? See the [runbook](#runbook-optional).
 
 ### 1. Get the code
 
@@ -48,7 +44,7 @@ python -m venv .venv
 python -m pip install -r requirements.txt
 ```
 
-Playwright is optional and not needed to run the app. If PowerShell blocks activation, follow your organization's approved execution policy.
+If PowerShell blocks activation, follow your organization's approved execution policy.
 
 ### 3. Sign in to Azure
 
@@ -59,11 +55,11 @@ az account show --query '{tenant:tenantId,subscription:id,account:user.name}' -o
 az ad signed-in-user show --query id -o tsv
 ```
 
-Verify the displayed tenant, subscription, and account match your approved target. Copy the last command's user object ID for the next step. The app uses that same signed-in user.
+Verify the displayed target and account. Copy the last command's output as `<user-object-id>`.
 
 ### 4. Preview the deployment
 
-The template creates a dedicated resource group, Search Basic, Storage, an Azure AI Services account with an embedding model, and scoped role assignments. Pick an approved region, such as `eastus`, and a new, generic demo label of at most 32 characters, such as `demo-1234`. The template generates resource names from the label.
+Choose an approved `<region>` and a new `<demo-label>` of at most 32 characters, such as `demo-1234`. Bicep generates the resource names.
 
 ```powershell
 az deployment sub what-if --subscription '<subscription-id>' --name 'archive-<demo-label>' --location '<region>' `
@@ -71,7 +67,7 @@ az deployment sub what-if --subscription '<subscription-id>' --name 'archive-<de
   --parameters environmentName='<demo-label>' location='<region>' presenterPrincipalId='<user-object-id>'
 ```
 
-**Review the preview and get any required cost approval.** Confirm the group `rg-archive-<demo-label>` is new, and stop if the preview shows anything other than creates in that group. A preview cannot guarantee the effective settings after policy is applied.
+Review the costs and preview. Proceed only if it creates a **new** `rg-archive-<demo-label>` group and its resources, without changing existing resources.
 
 ### 5. Deploy the resources
 
@@ -84,7 +80,7 @@ az deployment sub create --subscription '<subscription-id>' --name 'archive-<dem
   --query properties.outputs -o json
 ```
 
-Wait for the command to finish successfully. Keep its output: you need the resource names in the next step. If it fails, inspect the Azure deployment before retrying.
+Wait for success. Keep the output for the next step.
 
 ### 6. Configure the demo
 
@@ -95,7 +91,7 @@ Copy-Item .\config.example.json .\config.local.json
 notepad .\config.local.json
 ```
 
-Replace all nine placeholders with values from your sign-in and deployment output:
+Replace all nine placeholders:
 
 | Config key | Value |
 | --- | --- |
@@ -109,7 +105,7 @@ Replace all nine placeholders with values from your sign-in and deployment outpu
 | `AZURE_FOUNDRY_NAME` | `AZURE_FOUNDRY_NAME` output, not a URL |
 | `AZURE_OPENAI_EMBEDDING_DEPLOYMENT` | `AZURE_OPENAI_EMBEDDING_DEPLOYMENT` output |
 
-Save the file as UTF-8 without a byte-order mark. It is gitignored; keep it private and don't put tokens, passwords, keys, or endpoint overrides in it. The launcher verifies the tenant, subscription, and user before requesting tokens.
+Save as UTF-8 without a byte-order mark. The launcher checks the configured tenant, subscription, and user before requesting tokens.
 
 ### 7. Load the sample data
 
@@ -117,7 +113,7 @@ Save the file as UTF-8 without a byte-order mark. It is gitignored; keep it priv
 python -m support.start_demo configure --config .\config.local.json
 ```
 
-This extracts text from the sample XML and PDF, uploads the files, and starts the Search indexer, which generates embeddings. **A successful setup does not mean indexing has finished.** In your Search service's **Indexers** page, wait for `archive-records-indexer` to finish successfully with zero failed items. If it fails, inspect its errors before retrying.
+In Azure Portal, open your Search service's **Indexers** page. Wait for `archive-records-indexer` to finish successfully with zero failed items.
 
 ### 8. Run the app
 
@@ -125,161 +121,113 @@ This extracts text from the sample XML and PDF, uploads the files, and starts th
 python -m support.start_demo serve --config .\config.local.json
 ```
 
-Open **http://127.0.0.1:8765**. Select **Known invoice: INV-1001**, then click **Search records**. You should see `INV-1001` with **Download original** and **Download attachment** buttons. Try **Describe the repair (Hybrid)** too. Stop the app with Ctrl+C.
+Open **http://127.0.0.1:8765**:
 
-If your region doesn't offer the default embedding SKU or quota, review `embeddingSku` and `embeddingCapacity` in [`infra/main.bicep`](infra/main.bicep). Use the same overrides for preview and deployment. The demo requires `text-embedding-3-small` at 1536 dimensions.
+1. Select **Known invoice: INV-1001**, then **Search records**.
+2. Try **Download original**, **Download attachment**, and **Describe the repair (Hybrid)**.
+3. Stop the app with **Ctrl+C**.
 
-## Use existing dedicated resources
+---
 
-Have the resource owner verify these prerequisites; setup does not change Azure networking, authentication, billing plans, or role assignments:
+## Runbook (optional)
 
-- Search, Storage, and the model account must all be in the **one resource group, subscription, and tenant specified in the configuration**; splitting them across resource groups, subscriptions, or tenants is not supported.
-- Dedicated Search **Basic or higher**, compatible public endpoint, Entra data-plane authentication, system-assigned managed identity, and semantic ranker enabled (the template uses the free semantic plan, with its limits).
-- Dedicated HTTPS-only Storage with shared-key access and anonymous Blob access disabled; private containers `archive-originals` and `archive-index-ready`.
-- Compatible Foundry/Azure AI Services account and a deployed `text-embedding-3-small` model. Both indexing skill and query vectorizer must use that deployment and **1536** dimensions.
-- Operator: Reader on the resource group, Search Service Contributor and Search Index Data Contributor on Search, and Storage Blob Data Contributor scoped to the two demo containers (or another approved containing scope). The app does not directly call the model as the operator.
-- Search system identity: Storage Blob Data Reader on `archive-index-ready` and Cognitive Services OpenAI User on the model account.
-- Approved public HTTPS access, including Search-to-Blob/model access. RBAC alone does not override network policy.
+First-time setup ends above. Use only the sections you need below, from the repository folder with the virtual environment activated.
 
-The fixed Search objects are `archive-records`, `archive-records-source`, `archive-records-skillset`, and `archive-records-indexer`. Confirm no unrelated objects/data use those names or either container.
+### Start the demo again
 
-Skip steps 4–5. Follow [step 6](#6-configure-the-demo) using your existing resource names, then continue with steps 7–8. The demo label is a generic configuration value; existing resources do not require a matching tag.
+From the repository folder:
 
-## Refresh or change an existing demo
+```powershell
+.\.venv\Scripts\Activate.ps1
+python -m support.start_demo serve --config .\config.local.json
+```
 
-If existing definitions belong exclusively to this demo and replacement is approved:
+### Upload more synthetic records
+
+Edit `data\synthetic-archive.xml`, keeping the existing record format and unique IDs. For text PDF attachments, use `data\attachments\<record-id>.pdf` and the matching XML reference. This is not a general file-upload or OCR tool.
+
+```powershell
+python -m support.start_demo upload-only --config .\config.local.json
+```
+
+In Azure Portal, select your Search service → **Indexers** → `archive-records-indexer` → **Run**. Otherwise, its daily schedule picks up the prepared blobs. It does not watch local files.
+
+**Removing a local record does not delete its old blobs or search result.**
+
+### Update Search settings
+
+Updates semantic configuration and the daily schedule without uploading data:
+
+```powershell
+python -m support.start_demo search-settings --config .\config.local.json
+```
+
+### Evaluate sample search results
+
+```powershell
+python -m support.start_demo evaluate --config .\config.local.json --suite all
+```
+
+This tests expected sample IDs and ranks against live Azure resources and prints a report. It is not a production-quality benchmark. The demo relevance cutoff is not a confidence score and may hide relevant results.
+
+### Troubleshoot a failed step
+
+| Problem | What to check |
+| --- | --- |
+| Config or sign-in error | All nine config values, exact account name, tenant, and subscription. |
+| Public access disabled or HTTP 403 | Resource **Networking**, role assignments, and propagation. Policy can change settings after deployment. Ask the resource owner; do not bypass controls. |
+| No results or indexing failed | Indexer's latest errors, Search-to-Storage/model permissions, and model quota. |
+| Hybrid search fails | Semantic ranker availability and limits; `text-embedding-3-small` with 1536 dimensions. |
+| Existing definitions / HTTP 412 | Check ownership before replacement; do not blindly retry a concurrent-change error. |
+| Local app fails | Use exactly `http://127.0.0.1:8765`; check for another app using that port. Do not disable access checks. |
+
+<details>
+<summary>Use existing dedicated resources</summary>
+
+Complete setup steps 1-3, skip deployment steps 4-5, then continue at step 6 with existing names. Have the owner verify:
+
+- All three services are in the configured resource group, subscription, and tenant, with approved public HTTPS connectivity.
+- Search Basic or higher: Entra-only authentication, system-assigned identity, and semantic ranker enabled.
+- Storage: HTTPS-only, shared keys and anonymous access disabled; private containers `archive-originals` and `archive-index-ready`.
+- Model account: Entra-only authentication and `text-embedding-3-small`; skill and vectorizer use the same deployment at 1536 dimensions.
+- Your roles: group Reader, Search Service Contributor, Search Index Data Contributor, and Storage Blob Data Contributor on both demo containers.
+- Search identity roles: Storage Blob Data Reader on `archive-index-ready` and Cognitive Services OpenAI User on the model account.
+
+The four fixed Search names are `archive-records`, `archive-records-source`, `archive-records-skillset`, and `archive-records-indexer`. Only replace definitions known to belong to this demo:
 
 ```powershell
 python -m support.start_demo configure --config .\config.local.json --replace-existing
 ```
 
-To re-upload changed synthetic source data without replacing Search definitions, or to update semantic configuration/daily scheduling:
+</details>
 
-```powershell
-python -m support.start_demo upload-only --config .\config.local.json
-python -m support.start_demo search-settings --config .\config.local.json
-```
-
-Re-run the indexer after upload-only for immediate refresh. Its daily schedule polls prepared blobs; it does not watch local XML or extract files from the laptop.
-
-## Live acceptance checklist
-
-Use these checks after setup to verify the demo against your real Azure resources. Verify your Azure target first, and never save access tokens in reports.
-
-### Check the indexer and record count
-
-```powershell
-az account show --query '{tenant:tenantId,subscription:id,account:user.name}' -o json
-```
-
-Compare the displayed identity and target with `config.local.json`. Replace the placeholders below, then check the run triggered by setup:
-
-```powershell
-az rest --subscription '<subscription-id>' --method get --resource https://search.azure.com/ `
-  --url 'https://<search-service-name>.search.windows.net/indexers/archive-records-indexer/status?api-version=2025-09-01' `
-  --query 'lastResult.{status:status,processed:itemsProcessed,failed:itemsFailed,errors:errors,warnings:warnings}'
-```
-
-If the run is in progress, wait and check again. Look for `success`, zero failed items, and no unexpected errors or warnings. To start a new run after a data refresh, use the indexer's **Run** button in the Azure portal. An HTTP 409 can mean a run is already active; don't retry in a loop.
-
-```powershell
-az rest --subscription '<subscription-id>' --method get --resource https://search.azure.com/ `
-  --url 'https://<search-service-name>.search.windows.net/indexes/archive-records/docs/$count?api-version=2025-09-01'
-```
-
-Expect **100 records**. The count alone doesn't verify embeddings or relevance; use the hybrid preset and relevance evaluation below to test search behavior. Inspect the skillset and vectorizer deployment names and schema dimensions if model/vectorizer errors occur.
-
-### Eight presets and authenticated downloads
-
-With the app running, select and execute each preset. Expected checks, **not observed results**:
-
-| Preset | Expected check |
-| --- | --- |
-| Known invoice: INV-1001 | Only INV-1001; original XML and PDF download successfully |
-| Northstar 2019 invoice | Only INV-1001 under exact vendor/type/date constraints |
-| Describe the repair (Keyword) | INV-1001 appears; word-match order need not match hybrid |
-| Describe the repair (Hybrid) | INV-1001 first; relevance ranking shown |
-| Spare parts, not a repair (Hybrid) | PO-2001 first |
-| Casing repair, not a seal (Hybrid) | INV-1005 first |
-| PDF pressure hold (Keyword) | Only INV-1001 from the phrase inside the PDF |
-| Describe the PDF (Hybrid) | INV-1001 first |
-
-For both PDF presets, download original and attachment. The PDF must contain “fifteen-minute pressure hold” and “Bench gauge verification completed before release.” The original XML must contain the attachment reference, not those PDF-only phrases. Edit vendor to `Harbor Valve Works`; the attachment search should return no results and clear its preset caption. Verify downloads without making containers public.
-
-Optional automated browser checks exercise all eight presets/downloads and additional constraints; the live harness owns and stops its own loopback server, so stop any manually running instance first:
-
-```powershell
-python -m pip install -r requirements-dev.txt
-python -m pip install "playwright>=1.51,<2"
-python -m playwright install chromium
-$env:RUN_LIVE_DEMO_CHECK = '1'
-$env:DEMO_CONFIG = (Resolve-Path .\config.local.json).Path
-python -m pytest tests\business\test_presenter_live.py -q
-Remove-Item Env:\RUN_LIVE_DEMO_CHECK
-Remove-Item Env:\DEMO_CONFIG
-```
-
-### Live relevance evaluation
-
-```powershell
-python -m support.start_demo evaluate --config .\config.local.json --suite all
-# Optional explicit local report (keep private; not included in the distribution):
-python -m support.start_demo evaluate --config .\config.local.json --suite all --output .\evaluation.local.json
-```
-
-Require exit code zero; inspect all expected IDs, hybrid ranks, and summary counts. Keyword free-text results are a comparison baseline, not a guarantee of matching semantic expectations. Development and validation suites are small synthetic examples, not evidence of production quality.
-
-The evaluator emits its JSON report on stdout and progress on stderr; persist it only to an explicitly chosen private location if needed. Generated reports are never part of the source distribution.
-
-## Local tests and source packaging
+<details>
+<summary>Run local tests or build a source ZIP</summary>
 
 ```powershell
 python -m pip install -r requirements-dev.txt
 python -m pytest tests\technical tests\business\test_record_search.py -q
-# Optional, after the Playwright setup above; mocked Azure, no live service validation:
-python -m pytest tests\business\test_presenter_offline.py -q
-# Packaging-only boundaries, independent of application fixtures:
-python -m pytest tests\technical\test_distribution.py --confcutdir=tests\technical -q
-```
-
-No Azure provisioning happens during these local tests. Browser tests skip when optional Playwright is absent; the live walkthrough requires both explicit opt-in and explicit config.
-
-The packager uses an exact file allowlist, not root recursion. Local config/state, Git history, caches, virtual environments, logs, plans, presentations, and generated reports are excluded. Only the known synthetic PDF is permitted as binary content. Source/output links and Windows reparse points are rejected; output must be outside the source tree and must not already exist. Missing approved files fail closed.
-
-After all source slices and tests are reviewed, the release operator can run:
-
-```powershell
 python .\tools\build_distribution.py --output ..\archive-record-finder-source.zip
 ```
 
-Review the exact extracted file list, source text, and synthetic PDF metadata before sharing. The allowlist is a boundary, not a secret scanner: it cannot recognize secrets inserted into approved source files. ZIP timestamps/order/permissions are normalized for repeatable builds with the same Python/zlib implementation.
+Local tests mock Azure and do not deploy resources. The ZIP builder excludes local configuration, Git history, caches, and reports; it is not a secret scanner. Review source and PDF metadata before sharing. Use a new output path outside the source folder.
 
-## Troubleshooting
+</details>
 
-- **Config/identity failure:** check strict JSON, all required values, explicit tenant login, selected subscription and exact operator account. Do not edit the validator or rely on cached defaults.
-- **Public network access preflight failure:** check **Networking** on Search, Storage, and the model account. A deployment can succeed while an Azure Policy changes the requested `publicNetworkAccess` setting. If policy disables public access, this unchanged demo cannot run there; use an approved compatible environment rather than relaxing the policy.
-- **403:** distinguish wrong identity/role from recipient network restrictions. Verify role scopes and propagation, then involve the resource owner; do not make Blob public, enable keys, or bypass a perimeter.
-- **Definition collision / 412:** inspect ownership and concurrent changes. Use replacement only for these dedicated objects; an ETag conflict needs review, not a blind retry.
-- **Missing results / count below 100:** inspect indexer last result, per-item errors, source container, Search identity permissions and embedding quota. A successful upload is not a successful indexing run.
-- **Vector/model errors:** confirm `text-embedding-3-small`, deployed model availability, identical skill/vectorizer deployment names, 1536 dimensions, and Search-to-model RBAC/connectivity.
-- **Hybrid/semantic failure:** check semantic enablement, plan allowance, region and throttling. The app surfaces ranking errors; it does not silently pretend keyword ranking is semantic ranking.
-- **Loopback 403 / port occupied:** use the exact URL and UI-generated request token. Stop only your own server; do not disable Host/Origin checks or kill unrelated listeners.
-- **PDF extraction fails:** use the unmodified synthetic text PDF. Scanned, encrypted, malformed, oversized, or arbitrary-schema documents are outside this demo.
+### Delete the demo resources
 
-## Costs and scoped cleanup
-
-Stopping the local app does **not** stop Azure charges. Search capacity, model usage/deployments, Storage, semantic requests, scheduled indexing and any platform logging may continue. Review current regional pricing and budgets before deploying. Remove the daily indexer or dedicated resources when no longer needed, with resource-owner approval.
-
-For a **fresh, dedicated group created solely by this demo**, inspect its full contents before deletion:
+**Destructive: only for the dedicated group created by this demo.** Check the target against `config.local.json` and inspect the contents first:
 
 ```powershell
 az resource list --subscription '<subscription-id>' --resource-group '<demo-resource-group>' -o table
 ```
 
-Only after confirming every contained resource is disposable and deletion is approved:
+With owner approval, delete only if every resource shown is disposable:
 
 ```powershell
 az group delete --subscription '<subscription-id>' --name '<demo-resource-group>'
 ```
 
-Never delete an existing/shared resource group through this procedure. For the existing-resource path, have the owner remove only the four named Search objects and demo-owned blobs/containers after reviewing dependencies and retention requirements; do not delete accounts, unrelated data, shared model deployments, or shared role assignments. Remove local config and evaluation artifacts separately when no longer needed.
+Never delete a shared group. For existing resources, ask the owner to remove only demo-owned Search objects and blobs after checking dependencies and retention. Remove private local config and reports separately.
+
+**Limits:** Azure public cloud only; no private-only networks, sovereign clouds, arbitrary endpoint overrides, production authorization, arbitrary XML import, scanned-PDF OCR, or automatic deletion reconciliation.
