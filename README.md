@@ -4,7 +4,16 @@ A local Azure AI Search demo with 100 fictional XML records, one linked PDF, key
 
 **Status:** Resource deployment was tested; live search and downloads are not yet verified. Network policy blocked setup in the test environments.
 
-[First-time setup](#setup-installation-and-usage) | [Optional runbook](#runbook-optional) | [Security](#security-considerations)
+[UI examples](#ui-examples) | [First-time setup](#setup-installation-and-usage) | [Optional runbook](#runbook-optional) | [Security](#security-considerations)
+
+## UI examples
+
+Recorded screenshots using the fictional sample data, not proof of live acceptance for this portable package. Click an image to enlarge it.
+
+| Hybrid search | Search inside a PDF |
+| --- | --- |
+| Describe a repair in plain language and see the matching invoice. | Find an invoice using text extracted from its linked PDF. |
+| [![Hybrid search for a worn pump seal repair, showing INV-1001 and XML/PDF download buttons.](https://raw.githubusercontent.com/shaeelafsar/archive-record-finder-portable/main/docs/images/hybrid-search.png)](https://raw.githubusercontent.com/shaeelafsar/archive-record-finder-portable/main/docs/images/hybrid-search.png) | [![Keyword search for fifteen-minute pressure hold, showing the phrase in the PDF attachment text for INV-1001.](https://raw.githubusercontent.com/shaeelafsar/archive-record-finder-portable/main/docs/images/pdf-text-search.png)](https://raw.githubusercontent.com/shaeelafsar/archive-record-finder-portable/main/docs/images/pdf-text-search.png) |
 
 ## Prerequisites
 
