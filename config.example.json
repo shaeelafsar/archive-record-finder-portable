@@ -1,0 +1,11 @@
+{
+  "AZURE_ENV_NAME": "<demo-label>",
+  "AZURE_SUBSCRIPTION_ID": "<subscription-guid>",
+  "AZURE_TENANT_ID": "<tenant-guid>",
+  "AZURE_EXPECTED_ACCOUNT": "<presenter-upn>",
+  "AZURE_RESOURCE_GROUP": "<dedicated-demo-resource-group>",
+  "AZURE_SEARCH_SERVICE_NAME": "<search-service-name>",
+  "AZURE_STORAGE_ACCOUNT_NAME": "<storage-account-name>",
+  "AZURE_FOUNDRY_NAME": "<foundry-account-name>",
+  "AZURE_OPENAI_EMBEDDING_DEPLOYMENT": "<embedding-deployment-name>"
+}

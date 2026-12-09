@@ -1,0 +1,1 @@
+"""Archive Record Finder application."""

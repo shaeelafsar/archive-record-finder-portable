@@ -1,0 +1,503 @@
+<?xml version="1.0" encoding="utf-8"?>
+<archive>
+  <record id="INV-1001">
+    <invoiceNumber>INV-1001</invoiceNumber><vendorName>Northstar Industrial Supply</vendorName><recordDate>2019-04-15</recordDate><documentType>Invoice</documentType>
+    <title>Mechanical seal renewal</title><content>A technician installed a replacement mechanical seal on a leaking centrifugal pump at the Westfield facility. The charge covers the new seal and the labor to install it.</content>
+    <attachment file="attachments/INV-1001.pdf" />
+  </record>
+  <record id="INV-1002">
+    <invoiceNumber>INV-1002</invoiceNumber><vendorName>Northstar Industrial Supply</vendorName><recordDate>2021-08-03</recordDate><documentType>Invoice</documentType>
+    <title>Bearings for pump overhaul</title><content>Supply of bearings and couplings for a planned pump overhaul at Westfield.</content>
+    <attachment>Packing list for pump bearing parts.</attachment>
+  </record>
+  <record id="INV-1003">
+    <invoiceNumber>INV-1003</invoiceNumber><vendorName>Harbor Valve Works</vendorName><recordDate>2019-10-11</recordDate><documentType>Invoice</documentType>
+    <title>Valve gasket maintenance</title><content>Valve gasket inspection and replacement on a water line.</content>
+    <attachment>Inspection report for the water-line valve.</attachment>
+  </record>
+  <record id="PO-2001">
+    <invoiceNumber>PO-2001</invoiceNumber><vendorName>Atlas Mechanical Services</vendorName><recordDate>2018-02-20</recordDate><documentType>Purchase Order</documentType>
+    <title>Pump seal stock</title><content>The warehouse ordered spare pump seals to keep on hand for future use. No pump leak was reported.</content>
+    <attachment>Purchase order terms for spare seals.</attachment>
+  </record>
+  <record id="INV-1004">
+    <invoiceNumber>INV-1004</invoiceNumber><vendorName>Atlas Mechanical Services</vendorName><recordDate>2020-06-08</recordDate><documentType>Invoice</documentType>
+    <title>Emergency motor repair</title><content>Rewinding a failed electric motor and replacing its drive coupling.</content>
+    <attachment>Motor repair completion report.</attachment>
+  </record>
+  <record id="INV-1005">
+    <invoiceNumber>INV-1005</invoiceNumber><vendorName>Silverbrook Process Equipment</vendorName><recordDate>2019-11-25</recordDate><documentType>Invoice</documentType>
+    <title>Pump casing repair</title><content>The crew repaired the cracked pump housing after a water leak. They did not replace the seal.</content>
+    <attachment>Casing repair quality report.</attachment>
+  </record>
+  <record id="INV-1006">
+    <invoiceNumber>INV-1006</invoiceNumber><vendorName>Silverbrook Process Equipment</vendorName><recordDate>2022-01-19</recordDate><documentType>Invoice</documentType>
+    <title>Preventive pump service</title><content>Annual pump inspection, lubricant replacement and vibration measurements.</content>
+    <attachment>Preventive service checklist.</attachment>
+  </record>
+  <record id="INV-1007">
+    <invoiceNumber>INV-1007</invoiceNumber><vendorName>Harbor Valve Works</vendorName><recordDate>2017-12-05</recordDate><documentType>Invoice</documentType>
+    <title>Control valve actuator</title><content>Replacement actuator for a temperature control valve in the process line.</content>
+    <attachment>Actuator serial number and installation report.</attachment>
+  </record>
+  <record id="INV-1008">
+    <invoiceNumber>INV-1008</invoiceNumber><vendorName>Brackenmere Air Systems</vendorName><recordDate>2017-03-16</recordDate><documentType>Invoice</documentType>
+    <title>Compressor aftercooler cleaning</title><content>Cleaned the finned aftercooler on Bay 2's rotary screw compressor after discharge temperature rose during the afternoon shift. The cooler was removed, washed and refitted during a Saturday isolation.</content>
+    <attachment>Service worksheet: outlet temperature dropped from 58 to 39 degrees Celsius at comparable load; photographs show the cleaned fin passages.</attachment>
+  </record>
+  <record id="INV-1009">
+    <invoiceNumber>INV-1009</invoiceNumber><vendorName>Rookfen Motion Works</vendorName><recordDate>2017-07-07</recordDate><documentType>Invoice</documentType>
+    <title>Take-up carriage rebuild</title><content>Overhauled the weighted take-up carriage on the East Apron aggregate conveyor after the guides began binding. Fitted new rollers and aligned the carriage before restarting the line empty.</content>
+    <attachment>Run-in sheet: carriage travelled freely through the marked operating range; no belt drift was observed during the first loaded pass.</attachment>
+  </record>
+  <record id="INV-1010">
+    <invoiceNumber>INV-1010</invoiceNumber><vendorName>Cinderbank Thermal Works</vendorName><recordDate>2017-12-19</recordDate><documentType>Invoice</documentType>
+    <title>Dryer access-door refractory repair</title><content>Removed loose refractory at the inspection door of Alder Reach's rotary dryer. Rebuilt the damaged corner with insulating castable while keeping the existing door hardware in service.</content>
+    <attachment>Cure log: gradual heat-up completed over two shifts; the patch remained intact when the dryer was returned to production.</attachment>
+  </record>
+  <record id="INV-1011">
+    <invoiceNumber>INV-1011</invoiceNumber><vendorName>Glassmere Instrument Lab</vendorName><recordDate>2018-02-14</recordDate><documentType>Invoice</documentType>
+    <title>Coating oven probe calibration</title><content>Bench-calibrated three removable temperature probes from the coating oven at Briar Quay. One probe had begun drifting near the upper end of its process range and was set aside.</content>
+    <attachment>Calibration certificate: lists reference readings and as-found deviations at 80, 140 and 200 degrees Celsius; probe TC-17 failed the upper-point tolerance.</attachment>
+  </record>
+  <record id="INV-1012">
+    <invoiceNumber>INV-1012</invoiceNumber><vendorName>Foxhollow Electrical Works</vendorName><recordDate>2018-05-03</recordDate><documentType>Invoice</documentType>
+    <title>Damper drive commissioning</title><content>Commissioned a replacement variable-frequency drive on the North Annex exhaust damper. Restored the existing speed reference and checked that a loss of control signal left the damper in its specified fallback position.</content>
+    <attachment>Commissioning sheet: three commanded positions agreed with actuator feedback; the old drive was returned to the site spares cage.</attachment>
+  </record>
+  <record id="INV-1013">
+    <invoiceNumber>INV-1013</invoiceNumber><vendorName>Bluefen Water Systems</vendorName><recordDate>2018-08-22</recordDate><documentType>Invoice</documentType>
+    <title>Clarifier rake inspection</title><content>Inspected the bridge-mounted rake after the clarifier drive indicated elevated torque. Removed fibrous debris at the centre well and checked the scraper arms for distortion.</content>
+    <attachment>Inspection sketch: debris was concentrated at the east arm; the skimmer and scraper clearances remained within the agreed limits.</attachment>
+  </record>
+  <record id="INV-1014">
+    <invoiceNumber>INV-1014</invoiceNumber><vendorName>Wicker Tor Fabrication</vendorName><recordDate>2018-11-06</recordDate><documentType>Invoice</documentType>
+    <title>Bagging chute wear-liner rework</title><content>Replaced the lower abrasion plate on the bagging transfer chute, where an exposed edge was catching sacks. Supplied countersunk fasteners so the new liner sat flush with the existing side plate.</content>
+    <attachment>Fabrication closeout: includes a bolt pattern sketch and a note that all twenty trial sacks cleared the chute without snagging.</attachment>
+  </record>
+  <record id="INV-1015">
+    <invoiceNumber>INV-1015</invoiceNumber><vendorName>Siltbridge Filtration Works</vendorName><recordDate>2019-01-17</recordDate><documentType>Invoice</documentType>
+    <title>Dust collector bag replacement</title><content>Changed filter bags in the west compartment of the kiln dust collector after repeated high differential-pressure readings. The east compartment was isolated from the work and left unchanged.</content>
+    <attachment>Changeout checklist: records the replacement bag lot, photographs of blinded fabric and the clean-filter differential pressure at restart.</attachment>
+  </record>
+  <record id="INV-1016">
+    <invoiceNumber>INV-1016</invoiceNumber><vendorName>Cinderbank Thermal Works</vendorName><recordDate>2019-03-27</recordDate><documentType>Invoice</documentType>
+    <title>Hot-water loop descaling</title><content>Cleaned a plate heat exchanger serving the process wash-water loop. Mineral scale on the utility side had reduced heat transfer without evidence of cross-contamination between the circuits.</content>
+    <attachment>Pre- and post-cleaning readings: approach temperature decreased at the same wash-water flow; includes a photograph of scale removed from the strainer.</attachment>
+  </record>
+  <record id="INV-1017">
+    <invoiceNumber>INV-1017</invoiceNumber><vendorName>Slatefen Handling Supply</vendorName><recordDate>2019-06-12</recordDate><documentType>Invoice</documentType>
+    <title>Pallet lift chain adjustment</title><content>Adjusted uneven chain tension on the pallet lift serving the packing mezzanine. The work followed intermittent skew at the discharge table when lifting full pallets.</content>
+    <attachment>Loaded-travel record: marks the left and right chain reference links and records level deck readings at the lower and upper stops.</attachment>
+  </record>
+  <record id="INV-1018">
+    <invoiceNumber>INV-1018</invoiceNumber><vendorName>Morrow Rill Controls</vendorName><recordDate>2019-09-04</recordDate><documentType>Invoice</documentType>
+    <title>Bin-level indication troubleshooting</title><content>Investigated false full alarms on the dry-mix day bin. A buildup on the vibrating fork was removed and the instrument bracket was moved clear of the normal fill stream.</content>
+    <attachment>Fault report: alarm timestamps matched filling cycles; after repositioning, three fills stopped only when the material reached the test mark.</attachment>
+  </record>
+  <record id="INV-1019">
+    <invoiceNumber>INV-1019</invoiceNumber><vendorName>Brackenmere Air Systems</vendorName><recordDate>2019-12-13</recordDate><documentType>Invoice</documentType>
+    <title>Air dryer drain overhaul</title><content>Rebuilt sticking automatic condensate drains on the instrument-air dryer skid. Operators had found standing water in the bowl after a cold night at the unheated Ribstone shed.</content>
+    <attachment>Drain test memo: each drain cycled automatically after condensate was introduced; the record also flags a damaged exterior insulation jacket for later replacement.</attachment>
+  </record>
+  <record id="INV-1020">
+    <invoiceNumber>INV-1020</invoiceNumber><vendorName>Foxhollow Electrical Works</vendorName><recordDate>2020-02-11</recordDate><documentType>Invoice</documentType>
+    <title>Cable tray support repair</title><content>Replaced bent wall brackets along the packaging gallery cable tray. The cable runs remained in place while temporary supports held the tray during the bracket change.</content>
+    <attachment>Closeout drawing: identifies the four renewed brackets and the riser that stayed outside the job boundary.</attachment>
+  </record>
+  <record id="INV-1021">
+    <invoiceNumber>INV-1021</invoiceNumber><vendorName>Glassmere Instrument Lab</vendorName><recordDate>2020-04-29</recordDate><documentType>Invoice</documentType>
+    <title>Platform scale corner-load verification</title><content>Verified the dispatch scale after moving it from the bulk lane to the covered loading bay. Adjusted its feet to stop the deck rocking under an off-centre load.</content>
+    <attachment>Test-weight certificate: corner-load readings are listed before and after levelling, along with a separate zero-return check.</attachment>
+  </record>
+  <record id="INV-1022">
+    <invoiceNumber>INV-1022</invoiceNumber><vendorName>Rookfen Motion Works</vendorName><recordDate>2020-07-21</recordDate><documentType>Invoice</documentType>
+    <title>Cooling tower fan pitch correction</title><content>Corrected inconsistent blade pitch on the Cell 3 axial fan after an inspection found a mismatch between adjacent blades. The work kept the existing hub and matched all blades to the marked reference.</content>
+    <attachment>Fan survey: records individual blade readings and includes a photograph of the index marks used to verify final alignment.</attachment>
+  </record>
+  <record id="INV-1023">
+    <invoiceNumber>INV-1023</invoiceNumber><vendorName>Merrow Span Access</vendorName><recordDate>2020-10-08</recordDate><documentType>Invoice</documentType>
+    <title>Walkway grating rehabilitation</title><content>Renewed loose grating clips along the cooling bay crossover and replaced one panel with a warped edge. The removed panel was sent back to the fabrication shop for dimensional review.</content>
+    <attachment>Inspection map: identifies the new panel and clip locations; the receiving supervisor documented a flush transition at both walkway landings.</attachment>
+  </record>
+  <record id="INV-1024">
+    <invoiceNumber>INV-1024</invoiceNumber><vendorName>Bluefen Water Systems</vendorName><recordDate>2021-01-13</recordDate><documentType>Invoice</documentType>
+    <title>Neutralisation tank diffuser cleaning</title><content>Removed deposits from the air diffuser grid in the wastewater neutralisation tank. The frame was retained and cleaned off-line while the adjacent treatment train handled the incoming flow.</content>
+    <attachment>Tank closeout: includes an underside photograph of the cleaned grid and observations from a clear-water bubble pattern check.</attachment>
+  </record>
+  <record id="INV-1025">
+    <invoiceNumber>INV-1025</invoiceNumber><vendorName>Siltbridge Filtration Works</vendorName><recordDate>2021-03-18</recordDate><documentType>Invoice</documentType>
+    <title>Cooling-water strainer basket repair</title><content>Repaired two distorted mesh baskets from the annealing-line utility header after debris was found downstream. The strainer bodies and their isolation hardware were not part of this job.</content>
+    <attachment>Bench inspection: lists the verified mesh opening and marks where reinforcement rings were renewed before the baskets were returned.</attachment>
+  </record>
+  <record id="INV-1026">
+    <invoiceNumber>INV-1026</invoiceNumber><vendorName>Morrow Rill Controls</vendorName><recordDate>2021-06-23</recordDate><documentType>Invoice</documentType>
+    <title>Historian tag remapping for chillers</title><content>Corrected swapped supply and return temperature tags in a legacy chiller dashboard after a controller cabinet replacement. Existing data was retained rather than backfilled with inferred readings.</content>
+    <attachment>Controls change record: lists the affected tags, the effective timestamp and operator comparisons against the local display.</attachment>
+  </record>
+  <record id="INV-1027">
+    <invoiceNumber>INV-1027</invoiceNumber><vendorName>Slatefen Handling Supply</vendorName><recordDate>2021-08-10</recordDate><documentType>Invoice</documentType>
+    <title>Dock leveller hinge pin exchange</title><content>Renewed worn hinge pins on Dock 4 after the leveller platform began dragging on one side at full lift. Existing deck and lip plates were retained.</content>
+    <attachment>Functional check: deck cycled through stored, raised and deployed positions; the lip sat squarely at the marked trailer test height.</attachment>
+  </record>
+  <record id="INV-1028">
+    <invoiceNumber>INV-1028</invoiceNumber><vendorName>Wicker Tor Fabrication</vendorName><recordDate>2021-09-24</recordDate><documentType>Invoice</documentType>
+    <title>Mixer guard hinge reinforcement</title><content>Reinforced distorted hinges on the hinged splash guard of a batch mixer. The job restored the guard opening without changing its interlock or obstructing routine vessel cleaning.</content>
+    <attachment>Shop report: dimensions were checked against the original mounting holes, and the guard opened fully after refitting.</attachment>
+  </record>
+  <record id="INV-1029">
+    <invoiceNumber>INV-1029</invoiceNumber><vendorName>Cinderbank Thermal Works</vendorName><recordDate>2021-12-09</recordDate><documentType>Invoice</documentType>
+    <title>Steam trap survey at curing ovens</title><content>Surveyed condensate discharge points along the curing oven gallery. Two traps were flagged for separate repair because their temperature patterns differed from otherwise comparable units.</content>
+    <attachment>Route log: numbered locations, upstream and downstream readings, and follow-up priorities are marked on a single gallery sketch.</attachment>
+  </record>
+  <record id="INV-1030">
+    <invoiceNumber>INV-1030</invoiceNumber><vendorName>Glassmere Instrument Lab</vendorName><recordDate>2022-01-25</recordDate><documentType>Invoice</documentType>
+    <title>Conductivity transmitter loop check</title><content>Verified conductivity indication from the rinse-water sample station to the control display. Cleaned dried residue from the sensor head before retesting against reference solutions.</content>
+    <attachment>Instrument worksheet: lists the two reference solutions and matching local and remote values; no transmitter replacement was needed.</attachment>
+  </record>
+  <record id="INV-1031">
+    <invoiceNumber>INV-1031</invoiceNumber><vendorName>Rookfen Motion Works</vendorName><recordDate>2022-03-09</recordDate><documentType>Invoice</documentType>
+    <title>Turntable drive alignment</title><content>Realigned the roller drive serving the inspection turntable after edge contact left a visible wear track. Retained the original rollers and replaced damaged shim packs beneath the drive frame.</content>
+    <attachment>Alignment card: final roller position was checked at four deck orientations; the earlier wear mark was retained as a monitoring reference.</attachment>
+  </record>
+  <record id="INV-1032">
+    <invoiceNumber>INV-1032</invoiceNumber><vendorName>Merrow Span Access</vendorName><recordDate>2022-04-26</recordDate><documentType>Invoice</documentType>
+    <title>Roof hatch counterbalance adjustment</title><content>Restored smooth travel of the roof access hatch serving the oven ventilation stacks. The hatch had been difficult to hold open while carrying routine inspection instruments.</content>
+    <attachment>Access checklist: hold-open latch engaged at full travel and released from the landing; the adjacent ladder was separately tagged for inspection.</attachment>
+  </record>
+  <record id="INV-1033">
+    <invoiceNumber>INV-1033</invoiceNumber><vendorName>Brackenmere Air Systems</vendorName><recordDate>2022-07-19</recordDate><documentType>Invoice</documentType>
+    <title>Header pressure regulator inspection</title><content>Examined unstable instrument-air pressure at the sample preparation bench. A torn regulator diaphragm was replaced and the downstream gauge was compared with a test reference before the bench reopened.</content>
+    <attachment>Repair card: records steady outlet pressure at three demand levels and identifies the replaced diaphragm by its fictional kit reference.</attachment>
+  </record>
+  <record id="INV-1034">
+    <invoiceNumber>INV-1034</invoiceNumber><vendorName>Bluefen Water Systems</vendorName><recordDate>2022-09-14</recordDate><documentType>Invoice</documentType>
+    <title>Overflow weir level survey</title><content>Surveyed uneven flow over the clarifier perimeter weir at Fallow Sill. Adjusted three low sections with shims after confirming the adjacent trough was clear of debris.</content>
+    <attachment>Elevation sheet: shows before and after offsets for each numbered sector and notes uniform flow during the final observation.</attachment>
+  </record>
+  <record id="INV-1035">
+    <invoiceNumber>INV-1035</invoiceNumber><vendorName>Foxhollow Electrical Works</vendorName><recordDate>2022-12-07</recordDate><documentType>Invoice</documentType>
+    <title>Motor control cabinet fan service</title><content>Replaced seized enclosure fans in the old screening building after thermal alarms appeared at high ambient temperatures. Cabinet controls and feeder settings were left as found.</content>
+    <attachment>Thermal inspection summary: cabinet temperatures settled after both fans were running; the removed units were retained for failure analysis.</attachment>
+  </record>
+  <record id="INV-1036">
+    <invoiceNumber>INV-1036</invoiceNumber><vendorName>Morrow Rill Controls</vendorName><recordDate>2023-02-06</recordDate><documentType>Invoice</documentType>
+    <title>Batch weigh feeder signal repair</title><content>Traced intermittent weight readings to a damaged junction box terminal on the fine-additive feeder. Re-terminated the affected circuit and ran a sequence of repeat batches with inert test material.</content>
+    <attachment>Repeatability worksheet: compares target and measured mass for each trial and annotates the original signal interruptions.</attachment>
+  </record>
+  <record id="INV-1037">
+    <invoiceNumber>INV-1037</invoiceNumber><vendorName>Siltbridge Filtration Works</vendorName><recordDate>2023-03-30</recordDate><documentType>Invoice</documentType>
+    <title>Filter press cloth inspection</title><content>Examined press cloths after a run of unusually damp filter cakes. Identified folds at the lower corners of two plates and replaced the affected cloths rather than the whole set.</content>
+    <attachment>Plate condition chart: marks retained and renewed cloth positions and compares cake condition from the first two test cycles.</attachment>
+  </record>
+  <record id="INV-1038">
+    <invoiceNumber>INV-1038</invoiceNumber><vendorName>Slatefen Handling Supply</vendorName><recordDate>2023-05-16</recordDate><documentType>Invoice</documentType>
+    <title>Discharge conveyor photoeye bracket repair</title><content>Replaced a flexing sensor bracket at the carton discharge. The old bracket allowed the beam to move during washdown, producing phantom cartons in the accumulation zone.</content>
+    <attachment>Verification note: records the beam target position and a continuous passage of sample cartons without an unexpected stop.</attachment>
+  </record>
+  <record id="INV-1039">
+    <invoiceNumber>INV-1039</invoiceNumber><vendorName>Wicker Tor Fabrication</vendorName><recordDate>2023-06-28</recordDate><documentType>Invoice</documentType>
+    <title>Silo roof vent flange replacement</title><content>Fabricated and fitted a stainless replacement flange where corrosion had thinned the roof vent mounting face. The vent assembly was inspected and found fit to reinstall.</content>
+    <attachment>Weld inspection and dimensional sheet: includes the final bolt circle, flange orientation and surface examination disposition.</attachment>
+  </record>
+  <record id="INV-1040">
+    <invoiceNumber>INV-1040</invoiceNumber><vendorName>Cinderbank Thermal Works</vendorName><recordDate>2023-08-17</recordDate><documentType>Invoice</documentType>
+    <title>Boiler access cover insulation renewal</title><content>Replaced damaged removable insulation jackets on two boiler access covers. The mounting hardware was reused, and the work did not disturb the pressure boundary.</content>
+    <attachment>Insulation handover: identifies the two covers by position and notes the remaining spare jacket in the thermal shop stockroom.</attachment>
+  </record>
+  <record id="INV-1041">
+    <invoiceNumber>INV-1041</invoiceNumber><vendorName>Glassmere Instrument Lab</vendorName><recordDate>2023-10-26</recordDate><documentType>Invoice</documentType>
+    <title>Tank radar level verification</title><content>Checked the radar level transmitter on the recovered-water tank against a supervised drawdown. Foam caused brief disagreement near the upper range but not at the low-level alarm point.</content>
+    <attachment>Verification trace: pairs marked sight-glass levels with indicated values and identifies the interval when foam was present.</attachment>
+  </record>
+  <record id="INV-1042">
+    <invoiceNumber>INV-1042</invoiceNumber><vendorName>Foxhollow Electrical Works</vendorName><recordDate>2024-01-17</recordDate><documentType>Invoice</documentType>
+    <title>Loading canopy light circuit repair</title><content>Restored two dark fixture groups under the north loading canopy. Inspection located moisture in an unused conduit stub rather than failure of the LED fixtures themselves.</content>
+    <attachment>Work completion note: lists the affected circuits and records an after-dark inspection from the truck approach lane.</attachment>
+  </record>
+  <record id="INV-1043">
+    <invoiceNumber>INV-1043</invoiceNumber><vendorName>Rookfen Motion Works</vendorName><recordDate>2024-02-29</recordDate><documentType>Invoice</documentType>
+    <title>Dryer trunnion contact correction</title><content>Inspected an uneven contact band on the discharge-end trunnion of a rotary dryer. Adjusted the support assembly during a cold shutdown and verified the contact mark once the shell rotated under normal load.</content>
+    <attachment>Condition report: records the contact band before and after the adjustment and schedules a follow-up check at the next planned outage.</attachment>
+  </record>
+  <record id="INV-1044">
+    <invoiceNumber>INV-1044</invoiceNumber><vendorName>Brackenmere Air Systems</vendorName><recordDate>2024-04-05</recordDate><documentType>Invoice</documentType>
+    <title>Blast cabinet extraction duct cleanout</title><content>Cleared accumulated grit from the horizontal branch of the blast cabinet exhaust duct. A damaged cleanout cover was renewed so future inspections would not require removing adjacent ductwork.</content>
+    <attachment>Cleanout record: identifies the recovered material as spent abrasive and compares airflow observations at the working opening before and after service.</attachment>
+  </record>
+  <record id="INV-1045">
+    <invoiceNumber>INV-1045</invoiceNumber><vendorName>Siltbridge Filtration Works</vendorName><recordDate>2024-05-21</recordDate><documentType>Invoice</documentType>
+    <title>Cartridge filter differential gauge exchange</title><content>Replaced a differential gauge that stayed at zero during filtration. The sensing lines were cleared and the new gauge responded when the cooling skid switched between clean and used cartridges.</content>
+    <attachment>Acceptance sheet: includes a before-change gauge photograph and readings from both cartridge banks after replacement.</attachment>
+  </record>
+  <record id="INV-1046">
+    <invoiceNumber>INV-1046</invoiceNumber><vendorName>Bluefen Water Systems</vendorName><recordDate>2024-07-02</recordDate><documentType>Invoice</documentType>
+    <title>Wash-bay trench screen restoration</title><content>Repaired a bent support frame beneath the removable trench screen. Solids had been bypassing the screen at one corner and accumulating in the downstream interceptor.</content>
+    <attachment>Fit-up check: records that the screen can be lifted from both handles and now bears evenly on all four corners.</attachment>
+  </record>
+  <record id="INV-1047">
+    <invoiceNumber>INV-1047</invoiceNumber><vendorName>Merrow Span Access</vendorName><recordDate>2024-09-11</recordDate><documentType>Invoice</documentType>
+    <title>Service platform kickplate repairs</title><content>Replaced bent kickplates along the west access platform above the pallet wrapper. Matched the existing attachment points to avoid adding new penetrations through the deck.</content>
+    <attachment>Handover sketch: marks repaired sections, the clearance at the gate swing and the location of removed hardware.</attachment>
+  </record>
+  <record id="INV-1048">
+    <invoiceNumber>INV-1048</invoiceNumber><vendorName>Morrow Rill Controls</vendorName><recordDate>2024-11-20</recordDate><documentType>Invoice</documentType>
+    <title>Batch ticket printer recovery</title><content>Restored the weigh station's ticket printer after a controller replacement changed the line-ending format. Archived ticket copies remained readable and were not regenerated.</content>
+    <attachment>Interface test log: includes representative fictional batch tickets and confirms that aborted batches do not produce dispatch slips.</attachment>
+  </record>
+  <record id="INV-1049">
+    <invoiceNumber>INV-1049</invoiceNumber><vendorName>Wicker Tor Fabrication</vendorName><recordDate>2025-01-22</recordDate><documentType>Invoice</documentType>
+    <title>Roller table end-stop refurbishment</title><content>Refurbished the retractable stops on the coil inspection table. The worn stops allowed small coils to contact the side guides when indexing into the inspection position.</content>
+    <attachment>Test-piece record: two reference coil diameters transferred at slow speed and stopped inside the marked inspection envelope.</attachment>
+  </record>
+  <record id="INV-1050">
+    <invoiceNumber>INV-1050</invoiceNumber><vendorName>Glassmere Instrument Lab</vendorName><recordDate>2025-03-06</recordDate><documentType>Invoice</documentType>
+    <title>Reference hygrometer recertification</title><content>Recertified the handheld humidity reference used to check storage rooms for moisture-sensitive powders. Replaced its inlet screen before checking the probe in a stable chamber.</content>
+    <attachment>Certificate summary: as-left deviation is recorded at three relative humidity levels with the next review month and fictional instrument tag.</attachment>
+  </record>
+  <record id="INV-1051">
+    <invoiceNumber>INV-1051</invoiceNumber><vendorName>Bluefen Water Systems</vendorName><recordDate>2025-05-08</recordDate><documentType>Invoice</documentType>
+    <title>Recycle basin turbidity sensor cleaning</title><content>Cleaned an optical sensor in the recycle basin after afternoon readings rose without corresponding changes in grab samples. A deposited film was found on the optical window.</content>
+    <attachment>Field comparison: includes paired instrument and sample readings before and after cleaning, plus a note about the changed inspection interval.</attachment>
+  </record>
+  <record id="INV-1052">
+    <invoiceNumber>INV-1052</invoiceNumber><vendorName>Slatefen Handling Supply</vendorName><recordDate>2025-07-15</recordDate><documentType>Invoice</documentType>
+    <title>Case diverter linkage service</title><content>Replaced a worn linkage pin and adjusted the travel of the case diverter serving the rework lane. The divert paddle had been rubbing wide cases at the end of its return stroke.</content>
+    <attachment>Lane trial sheet: records passage of narrow and wide cases in both route positions after the linkage work.</attachment>
+  </record>
+  <record id="INV-1053">
+    <invoiceNumber>INV-1053</invoiceNumber><vendorName>Foxhollow Electrical Works</vendorName><recordDate>2025-10-02</recordDate><documentType>Invoice</documentType>
+    <title>Transfer gallery junction box replacement</title><content>Replaced a cracked electrical enclosure in the cullet transfer gallery. Tagged and transferred the existing branch conductors without changing their field device assignments.</content>
+    <attachment>Termination schedule: cross-references the old and new terminal positions and includes a post-work check of each device indication.</attachment>
+  </record>
+  <record id="PO-2002">
+    <invoiceNumber>PO-2002</invoiceNumber><vendorName>Brackenmere Air Systems</vendorName><recordDate>2017-04-10</recordDate><documentType>Purchase Order</documentType>
+    <title>Compressor inlet filter stocking order</title><content>Ordered two cartons of inlet filters for the twin compressors in the Alder Reach utility building. Older elements remain in service until the next routine changeout.</content>
+    <attachment>Receiving instruction: check carton labels against both housing sizes and store replacement elements in the dry mezzanine cupboard.</attachment>
+  </record>
+  <record id="PO-2003">
+    <invoiceNumber>PO-2003</invoiceNumber><vendorName>Slatefen Handling Supply</vendorName><recordDate>2017-08-22</recordDate><documentType>Purchase Order</documentType>
+    <title>Idler frames for the cullet conveyor</title><content>Ordered impact idler frames for the loading section of the recycled glass conveyor. The replacement layout retains the existing conveyor width but calls for a deeper centre roll support.</content>
+    <attachment>Request drawing: shows frame hole centres, trough angle and the two installation positions nearest the feed chute.</attachment>
+  </record>
+  <record id="PO-2004">
+    <invoiceNumber>PO-2004</invoiceNumber><vendorName>Cinderbank Thermal Works</vendorName><recordDate>2017-11-28</recordDate><documentType>Purchase Order</documentType>
+    <title>Dryer refractory castable for outage</title><content>Reserved insulating castable and matching patch material for a January rotary dryer outage. Stock was allocated specifically to the first inspection ring and two access openings.</content>
+    <attachment>Material schedule: requires lot identification and unopened packaging; leftover stock is to be returned to covered storage.</attachment>
+  </record>
+  <record id="PO-2005">
+    <invoiceNumber>PO-2005</invoiceNumber><vendorName>Glassmere Instrument Lab</vendorName><recordDate>2018-01-09</recordDate><documentType>Purchase Order</documentType>
+    <title>Portable temperature reference loan</title><content>Ordered a short-term instrument loan for a planned comparison of coating oven probes. The reference is to go directly to the quality bench instead of general stores.</content>
+    <attachment>Loan requirements: include current calibration evidence, a protective case and a return inventory of supplied leads and adapters.</attachment>
+  </record>
+  <record id="PO-2006">
+    <invoiceNumber>PO-2006</invoiceNumber><vendorName>Foxhollow Electrical Works</vendorName><recordDate>2018-03-21</recordDate><documentType>Purchase Order</documentType>
+    <title>Auxiliary contacts for motor starters</title><content>Purchased spare auxiliary contact blocks for older starters in the Briar Quay panel room. The order distinguishes front-mount blocks from the newer side-mount pattern held in the same stores aisle.</content>
+    <attachment>Parts cross-reference: gives old and superseding catalogue references and identifies the cabinet drawers that accept the front-mount version.</attachment>
+  </record>
+  <record id="PO-2007">
+    <invoiceNumber>PO-2007</invoiceNumber><vendorName>Bluefen Water Systems</vendorName><recordDate>2018-06-14</recordDate><documentType>Purchase Order</documentType>
+    <title>Clarifier scraper blade segments</title><content>Ordered replacement polymer blade segments for the clarifier rake. The frame will be reused, so the blade holes must match the existing backing strip rather than the current standard pattern.</content>
+    <attachment>Dimensional extract: specifies handed end segments and shows a full-size hole-spacing detail for incoming inspection.</attachment>
+  </record>
+  <record id="PO-2008">
+    <invoiceNumber>PO-2008</invoiceNumber><vendorName>Wicker Tor Fabrication</vendorName><recordDate>2018-09-18</recordDate><documentType>Purchase Order</documentType>
+    <title>Replacement liners for hopper throat</title><content>Ordered abrasion-resistant lining plates for the aggregate hopper. Requested interchangeable centre plates and separately marked corner pieces because the existing assembly is not symmetrical.</content>
+    <attachment>Fabrication packet: includes cut shapes, countersink orientation and piece marks to be retained until field fit-up.</attachment>
+  </record>
+  <record id="PO-2009">
+    <invoiceNumber>PO-2009</invoiceNumber><vendorName>Merrow Span Access</vendorName><recordDate>2018-12-05</recordDate><documentType>Purchase Order</documentType>
+    <title>Workshop crossover stair treads</title><content>Ordered open-grate treads for the conveyor maintenance crossover, where fine granules tend to collect on flat steps. New treads must fit the current stringers without drilling.</content>
+    <attachment>Order sketch: identifies each tread width and the required leading-edge profile for the top landing transition.</attachment>
+  </record>
+  <record id="PO-2010">
+    <invoiceNumber>PO-2010</invoiceNumber><vendorName>Siltbridge Filtration Works</vendorName><recordDate>2019-02-07</recordDate><documentType>Purchase Order</documentType>
+    <title>Baghouse inspection tube stock</title><content>Ordered removable inspection tubes for the kiln baghouse differential-pressure circuit. The maintenance crew plans to replace damaged tubes during access rather than open the operating collector.</content>
+    <attachment>Packing note: separates the straight and formed tube bundles and requires caps over both ends during transit.</attachment>
+  </record>
+  <record id="PO-2011">
+    <invoiceNumber>PO-2011</invoiceNumber><vendorName>Rookfen Motion Works</vendorName><recordDate>2019-04-23</recordDate><documentType>Purchase Order</documentType>
+    <title>Gear reducer bench inspection</title><content>Commissioned a bench assessment of the removed reclaim conveyor reducer before deciding whether to reuse it. The initial order covers inspection only and does not authorize gear replacement.</content>
+    <attachment>Inspection scope: check shaft end play, tooth condition and oil debris; retain removed components with the unit pending disposition.</attachment>
+  </record>
+  <record id="PO-2012">
+    <invoiceNumber>PO-2012</invoiceNumber><vendorName>Morrow Rill Controls</vendorName><recordDate>2019-07-30</recordDate><documentType>Purchase Order</documentType>
+    <title>Limit switches for loading spouts</title><content>Ordered new travel switches for the telescoping loading spouts at the bulk dispatch shed. Existing brackets will be reused if the new switches match the documented lever reach.</content>
+    <attachment>Equipment schedule: upper and lower switch positions are listed separately, with the original connector orientation illustrated.</attachment>
+  </record>
+  <record id="PO-2013">
+    <invoiceNumber>PO-2013</invoiceNumber><vendorName>Glassmere Instrument Lab</vendorName><recordDate>2019-10-16</recordDate><documentType>Purchase Order</documentType>
+    <title>Bench balance repeatability check</title><content>Requested a callout to verify two sample preparation balances after a bench was moved. Service is limited to repeatability and eccentric loading checks unless another fault is documented.</content>
+    <attachment>Acceptance scope: report repeated readings and identify each bench position; do not combine results from the two instruments.</attachment>
+  </record>
+  <record id="PO-2014">
+    <invoiceNumber>PO-2014</invoiceNumber><vendorName>Cinderbank Thermal Works</vendorName><recordDate>2019-12-04</recordDate><documentType>Purchase Order</documentType>
+    <title>Removable steam header insulation covers</title><content>Ordered fitted insulation covers for three steam header inspection points. The pipework will be inspected regularly, so the covers must be removable without disturbing the adjacent fixed insulation.</content>
+    <attachment>Survey sheet: lists each cover length, nearby obstructions and the direction in which the fastenings must be accessible.</attachment>
+  </record>
+  <record id="PO-2015">
+    <invoiceNumber>PO-2015</invoiceNumber><vendorName>Slatefen Handling Supply</vendorName><recordDate>2020-01-28</recordDate><documentType>Purchase Order</documentType>
+    <title>Accumulation roller stocking order</title><content>Ordered gravity rollers for the outbound carton lanes at Ribstone. Stores will hold two widths so short replacements are not installed with improvised spacers.</content>
+    <attachment>Receiving label example: identifies face width and axle pattern; the initial delivery is to be booked as separate bins by size.</attachment>
+  </record>
+  <record id="PO-2016">
+    <invoiceNumber>PO-2016</invoiceNumber><vendorName>Bluefen Water Systems</vendorName><recordDate>2020-04-07</recordDate><documentType>Purchase Order</documentType>
+    <title>Sample station tubing and supports</title><content>Ordered replacement sample tubing and brackets for the wash-water monitoring bench. Routing will leave space behind the bench for removing the analyser cover.</content>
+    <attachment>Line list: differentiates the shorter rinse sample runs from the longer collection lines and flags supports that need stand-off spacers.</attachment>
+  </record>
+  <record id="PO-2017">
+    <invoiceNumber>PO-2017</invoiceNumber><vendorName>Merrow Span Access</vendorName><recordDate>2020-06-24</recordDate><documentType>Purchase Order</documentType>
+    <title>Inspection deck grating clamps</title><content>Ordered clamp sets for the removable inspection deck above the truck dumper. Different flange depths at the perimeter and central beam require two distinct clamp types.</content>
+    <attachment>Beam survey: maps the two clamp types, gives quantities per section and asks that the receiving team keep the sets separated.</attachment>
+  </record>
+  <record id="PO-2018">
+    <invoiceNumber>PO-2018</invoiceNumber><vendorName>Foxhollow Electrical Works</vendorName><recordDate>2020-09-01</recordDate><documentType>Purchase Order</documentType>
+    <title>Motor cabinet door filters</title><content>Purchased washable filter mats for cabinet doors in the screening plant. The old and new door patterns use different widths; both are needed for the winter maintenance round.</content>
+    <attachment>Stores schedule: notes latch clearance for each part size and requests flat packing to prevent creases at the edges.</attachment>
+  </record>
+  <record id="PO-2019">
+    <invoiceNumber>PO-2019</invoiceNumber><vendorName>Siltbridge Filtration Works</vendorName><recordDate>2020-11-17</recordDate><documentType>Purchase Order</documentType>
+    <title>Strainer basket mesh samples</title><content>Requested three mesh samples before ordering new cooling-water strainer baskets. The samples will be compared against the deposit retained during the last inspection.</content>
+    <attachment>Sample card instructions: mark opening size on each coupon and leave one untreated edge available for visual comparison.</attachment>
+  </record>
+  <record id="PO-2020">
+    <invoiceNumber>PO-2020</invoiceNumber><vendorName>Wicker Tor Fabrication</vendorName><recordDate>2021-02-10</recordDate><documentType>Purchase Order</documentType>
+    <title>Stainless washdown splash deflectors</title><content>Ordered formed deflectors to keep washdown spray away from the electrical side of the filler. Each panel must lift out for access to the drain channel behind the machine.</content>
+    <attachment>Shop drawing: indicates removable mounting tabs, edge finish and the drain gap to remain unobstructed after installation.</attachment>
+  </record>
+  <record id="PO-2021">
+    <invoiceNumber>PO-2021</invoiceNumber><vendorName>Brackenmere Air Systems</vendorName><recordDate>2021-04-27</recordDate><documentType>Purchase Order</documentType>
+    <title>Desiccant media for air dryer towers</title><content>Ordered fresh dryer media for a planned turnaround of the twin-tower instrument air unit. The order separates the support layer from the main bed material for staged loading.</content>
+    <attachment>Material data packet: requires unopened moisture-resistant bags and identifies the media classes by tower loading position.</attachment>
+  </record>
+  <record id="PO-2022">
+    <invoiceNumber>PO-2022</invoiceNumber><vendorName>Rookfen Motion Works</vendorName><recordDate>2021-07-08</recordDate><documentType>Purchase Order</documentType>
+    <title>Mould indexer guide rollers</title><content>Ordered replacement guide rollers for the casting line mould indexer. A spare pair is to stay in stores while the matched pair marked for the line is issued to the outage crew.</content>
+    <attachment>Inspection request: verifies wheel diameter, keyway geometry and axial play for each matched pair.</attachment>
+  </record>
+  <record id="PO-2023">
+    <invoiceNumber>PO-2023</invoiceNumber><vendorName>Morrow Rill Controls</vendorName><recordDate>2021-10-20</recordDate><documentType>Purchase Order</documentType>
+    <title>Operator panel display retrofit</title><content>Ordered a replacement display for the obsolete dryer console with an adapter plate to preserve the existing cabinet opening. Existing trend and alarm pages must be retained for operators.</content>
+    <attachment>Acceptance outline: requires a bench demonstration of alarm acknowledgement, historical trend navigation and the unchanged access roles.</attachment>
+  </record>
+  <record id="PO-2024">
+    <invoiceNumber>PO-2024</invoiceNumber><vendorName>Glassmere Instrument Lab</vendorName><recordDate>2021-12-15</recordDate><documentType>Purchase Order</documentType>
+    <title>Humidity chamber reference checks</title><content>Booked laboratory verification of two portable humidity references before the powder store audit. The older unit should be checked first so that one reference remains available on site.</content>
+    <attachment>Return instructions: supply separate certificates and use the original transit caps rather than packing the probes loose together.</attachment>
+  </record>
+  <record id="PO-2025">
+    <invoiceNumber>PO-2025</invoiceNumber><vendorName>Bluefen Water Systems</vendorName><recordDate>2022-01-11</recordDate><documentType>Purchase Order</documentType>
+    <title>Settling basin outlet baffle panels</title><content>Ordered non-metallic replacement baffles to limit floating debris entering the settling basin outlet channel. Panels must fit the existing guides and be removable from above the deck.</content>
+    <attachment>Dimensional schedule: pairs each panel with its measured guide opening and lists required clearance above the waterline.</attachment>
+  </record>
+  <record id="PO-2026">
+    <invoiceNumber>PO-2026</invoiceNumber><vendorName>Siltbridge Filtration Works</vendorName><recordDate>2022-03-31</recordDate><documentType>Purchase Order</documentType>
+    <title>Filter press cloth trial set</title><content>Ordered a small trial lot of alternate cloth for the rinse-solids press. The remaining press plates will use the current material so operators can compare cake release on the same production cycle.</content>
+    <attachment>Trial brief: requests distinct edge stitching and a plate position list for tracking cloth condition between cycles.</attachment>
+  </record>
+  <record id="PO-2027">
+    <invoiceNumber>PO-2027</invoiceNumber><vendorName>Cinderbank Thermal Works</vendorName><recordDate>2022-05-12</recordDate><documentType>Purchase Order</documentType>
+    <title>Dryer exhaust temperature survey</title><content>Scheduled an exhaust temperature survey following installation of new duct insulation at the Alder Reach drying line. The survey is to include both standalone operation and simultaneous operation with the adjacent dryer.</content>
+    <attachment>Measurement scope: defines observation points, production conditions and the requested comparison against archived operator rounds.</attachment>
+  </record>
+  <record id="PO-2028">
+    <invoiceNumber>PO-2028</invoiceNumber><vendorName>Slatefen Handling Supply</vendorName><recordDate>2022-07-06</recordDate><documentType>Purchase Order</documentType>
+    <title>Fork guide rails for charge pallets</title><content>Ordered tapered guides for the charge pallet staging rack to reduce repeated contact with the rear stops. The order calls for separate left and right components rather than mirrored installation in the field.</content>
+    <attachment>Fit-up sketch: uses a reference pallet to show engagement depth and clearance to each rack upright.</attachment>
+  </record>
+  <record id="PO-2029">
+    <invoiceNumber>PO-2029</invoiceNumber><vendorName>Merrow Span Access</vendorName><recordDate>2022-09-27</recordDate><documentType>Purchase Order</documentType>
+    <title>Access gate latch replacements</title><content>Ordered replacement latches for three mezzanine service gates whose lever springs no longer returned freely. The current gate stops and hinges are to remain in service.</content>
+    <attachment>Site schedule: records gate handing and frame opening for each location, with one photo taken from the approach side.</attachment>
+  </record>
+  <record id="PO-2030">
+    <invoiceNumber>PO-2030</invoiceNumber><vendorName>Foxhollow Electrical Works</vendorName><recordDate>2022-11-15</recordDate><documentType>Purchase Order</documentType>
+    <title>Weatherproof fixture replacements</title><content>Ordered low-profile fixtures for the lower conveyor gallery, where overhead clearance limits fixture depth. Existing lighting circuits will be retained and checked separately by the site team.</content>
+    <attachment>Fixture comparison sheet: lists bracket orientation and expected coverage across the maintenance route; substitutions require the same mounting envelope.</attachment>
+  </record>
+  <record id="PO-2031">
+    <invoiceNumber>PO-2031</invoiceNumber><vendorName>Brackenmere Air Systems</vendorName><recordDate>2023-01-26</recordDate><documentType>Purchase Order</documentType>
+    <title>Compressed-air header isolation survey</title><content>Requested field identification of branch isolation points in the old finishing shop. Drawings in the maintenance archive do not show several later connections near the workbenches.</content>
+    <attachment>Survey deliverables: one annotated plan, durable branch labels and a list of any line segments that cannot be traced safely.</attachment>
+  </record>
+  <record id="PO-2032">
+    <invoiceNumber>PO-2032</invoiceNumber><vendorName>Rookfen Motion Works</vendorName><recordDate>2023-03-14</recordDate><documentType>Purchase Order</documentType>
+    <title>Rotary screen drive belt kit</title><content>Ordered a matched set of drive belts for the fines recovery screen before the spring outage. Earlier belts from mixed lots had shown uneven wear and are not to be added to the new set.</content>
+    <attachment>Stock issue instruction: keep the marked belts together in the original sleeve and issue the entire set to one drive.</attachment>
+  </record>
+  <record id="PO-2033">
+    <invoiceNumber>PO-2033</invoiceNumber><vendorName>Morrow Rill Controls</vendorName><recordDate>2023-05-04</recordDate><documentType>Purchase Order</documentType>
+    <title>Weigh feeder junction box spares</title><content>Ordered spare enclosure kits for feeders exposed to washdown. The order requires removable terminal carriers to limit outage time during replacement of a damaged housing.</content>
+    <attachment>Supplier submittal checklist: requires photos of the terminal carrier, entry positions and the enclosure with its cover installed.</attachment>
+  </record>
+  <record id="PO-2034">
+    <invoiceNumber>PO-2034</invoiceNumber><vendorName>Wicker Tor Fabrication</vendorName><recordDate>2023-06-07</recordDate><documentType>Purchase Order</documentType>
+    <title>Inspection covers for transfer spouts</title><content>Ordered hinged covers for inspection openings in the aggregate transfer spouts. The covers must open away from the walkway and be replaceable without disturbing the spout supports.</content>
+    <attachment>Opening register: distinguishes old rectangular doors from newer square cutouts and links each cover to its marked opening.</attachment>
+  </record>
+  <record id="PO-2035">
+    <invoiceNumber>PO-2035</invoiceNumber><vendorName>Glassmere Instrument Lab</vendorName><recordDate>2023-08-29</recordDate><documentType>Purchase Order</documentType>
+    <title>Low-range pressure gauge comparison</title><content>Requested verification of gauges used at the laboratory duct test stand. Two gauges have similar dial faces but different zero scales and must be recorded under their individual equipment tags.</content>
+    <attachment>Calibration order notes: report readings while increasing and decreasing pressure, and photograph the tag on each returned instrument.</attachment>
+  </record>
+  <record id="PO-2036">
+    <invoiceNumber>PO-2036</invoiceNumber><vendorName>Siltbridge Filtration Works</vendorName><recordDate>2023-10-18</recordDate><documentType>Purchase Order</documentType>
+    <title>Return-air filter holding frames</title><content>Ordered replacement frames for the mixing hall return-air filter bank. The new frames are intended to correct visible gaps where previous filters did not sit evenly along the retaining rails.</content>
+    <attachment>Vendor layout review: specifies two frame depths and requires confirmation that filter elements can be withdrawn from the service aisle.</attachment>
+  </record>
+  <record id="PO-2037">
+    <invoiceNumber>PO-2037</invoiceNumber><vendorName>Bluefen Water Systems</vendorName><recordDate>2023-12-12</recordDate><documentType>Purchase Order</documentType>
+    <title>Sample trough flow indicator</title><content>Ordered a visual flow indicator for the recovered-water sampling branch. The panel opening is fixed, so the scale and fittings must be visible without moving the adjacent conductivity transmitter.</content>
+    <attachment>Submittal: drawing shows connector direction, sight-tube length and the panel cutout from the maintenance side.</attachment>
+  </record>
+  <record id="PO-2038">
+    <invoiceNumber>PO-2038</invoiceNumber><vendorName>Slatefen Handling Supply</vendorName><recordDate>2024-01-30</recordDate><documentType>Purchase Order</documentType>
+    <title>Return conveyor belt splice materials</title><content>Ordered belting and matching splice supplies for the short carton-return conveyor. The order keeps a single matching batch of materials together for the scheduled weekend work.</content>
+    <attachment>Receiving worksheet: checks belt width, cover marking and kit expiry where applicable, with a line for quarantining incomplete kits.</attachment>
+  </record>
+  <record id="PO-2039">
+    <invoiceNumber>PO-2039</invoiceNumber><vendorName>Cinderbank Thermal Works</vendorName><recordDate>2024-03-05</recordDate><documentType>Purchase Order</documentType>
+    <title>Refractory witness samples for furnace door</title><content>Requested witness samples from the same material lot intended for a furnace door lining repair. Samples are for archive and comparison if the new material wears unevenly in service.</content>
+    <attachment>Sampling note: specifies matching lot marks on the sample and material paperwork, with storage in the dry quality cabinet.</attachment>
+  </record>
+  <record id="PO-2040">
+    <invoiceNumber>PO-2040</invoiceNumber><vendorName>Merrow Span Access</vendorName><recordDate>2024-04-24</recordDate><documentType>Purchase Order</documentType>
+    <title>Ladder landing barrier retrofit</title><content>Ordered a bolt-on barrier for the landing outside the granulator inspection area. The new assembly must leave the existing lifting route clear when the barrier is in its service position.</content>
+    <attachment>Layout review: identifies the service envelope and checks compatibility with the preserved grating fixing points.</attachment>
+  </record>
+  <record id="PO-2041">
+    <invoiceNumber>PO-2041</invoiceNumber><vendorName>Foxhollow Electrical Works</vendorName><recordDate>2024-06-19</recordDate><documentType>Purchase Order</documentType>
+    <title>Panel ammeter retrofit kit</title><content>Ordered analogue ammeters for a legacy motor starter row after two indicators stuck at full deflection. The kit is to fit the existing panel cutouts and match the marking scheme on adjacent meters.</content>
+    <attachment>Compatibility schedule: lists cutout dimensions and scale ranges by panel, with the old dial faces photographed as references.</attachment>
+  </record>
+  <record id="PO-2042">
+    <invoiceNumber>PO-2042</invoiceNumber><vendorName>Rookfen Motion Works</vendorName><recordDate>2024-08-08</recordDate><documentType>Purchase Order</documentType>
+    <title>Bench rollers for dryer shell inspection</title><content>Ordered portable support rollers for inspecting a removed dryer section in the repair shop. The roller stands will be positioned on a fixture instead of directly on the shop floor.</content>
+    <attachment>Fixture interface drawing: includes mounting slots, maximum stand envelope and a reference location for the inspection marks.</attachment>
+  </record>
+  <record id="PO-2043">
+    <invoiceNumber>PO-2043</invoiceNumber><vendorName>Morrow Rill Controls</vendorName><recordDate>2024-10-16</recordDate><documentType>Purchase Order</documentType>
+    <title>Batch label printer consumables</title><content>Ordered label stock and compatible ribbons for the dry mix dispatch printers. The new labels must remain readable after cartons are transferred through the chilled staging room.</content>
+    <attachment>Qualification worksheet: asks receiving to retain one printed sample from each roll lot after a trial on a reference carton.</attachment>
+  </record>
+  <record id="PO-2044">
+    <invoiceNumber>PO-2044</invoiceNumber><vendorName>Wicker Tor Fabrication</vendorName><recordDate>2024-12-03</recordDate><documentType>Purchase Order</documentType>
+    <title>Stainless nameplates for utility branches</title><content>Ordered engraved equipment plates for the dry utility header renovation. The plate names are taken from the current branch sketch rather than obsolete descriptions on the original drawing.</content>
+    <attachment>Engraving proof: groups fictional tag numbers by route and indicates hole orientation for plates installed on narrow brackets.</attachment>
+  </record>
+  <record id="PO-2045">
+    <invoiceNumber>PO-2045</invoiceNumber><vendorName>Brackenmere Air Systems</vendorName><recordDate>2025-02-26</recordDate><documentType>Purchase Order</documentType>
+    <title>Air receiver drain collection vessels</title><content>Ordered removable collection vessels for the compressor room condensate stations. Existing trays will remain beneath the vessels and have limited clearance around their handles.</content>
+    <attachment>Trial fit instructions: compare the handle clearance in both tray positions and confirm the vessel can be withdrawn without moving other equipment.</attachment>
+  </record>
+  <record id="PO-2046">
+    <invoiceNumber>PO-2046</invoiceNumber><vendorName>Siltbridge Filtration Works</vendorName><recordDate>2025-04-09</recordDate><documentType>Purchase Order</documentType>
+    <title>Dust collector inspection access kit</title><content>Ordered replacement latches and viewing inserts for two baghouse inspection doors. The parts will be held until the scheduled compartment isolation later in the year.</content>
+    <attachment>Door identification sheet: calls out the two older door patterns, marks hole centres and includes a bagged-hardware packing note.</attachment>
+  </record>
+  <record id="PO-2047">
+    <invoiceNumber>PO-2047</invoiceNumber><vendorName>Bluefen Water Systems</vendorName><recordDate>2025-06-25</recordDate><documentType>Purchase Order</documentType>
+    <title>Clarifier scum trough splash shields</title><content>Ordered shields for the scum trough at Fallow Sill after material repeatedly fell onto the outside ledge during skimming. The assemblies must not block removal of the trough for cleaning.</content>
+    <attachment>Fabrication review packet: includes ledge measurements and records three clearance checks against the skimmer travel path.</attachment>
+  </record>
+</archive>

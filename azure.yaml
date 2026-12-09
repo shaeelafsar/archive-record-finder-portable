@@ -1,0 +1,4 @@
+name: archive-record-finder
+infra:
+  provider: bicep
+  path: infra
